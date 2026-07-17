@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Website Designed & Developed by MK Web Studio -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dental Care | Dental Clinic | MK Web Studio Demo</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Experience world-class dental care with our expert team. From cosmetic dentistry to oral surgery, we provide luxury dental services with state-of-the-art technology.">
+    <meta name="author" content="MK Web Studio">
+    <meta name="copyright" content="© 2026 MK Web Studio">
+    <link rel="canonical" href="https://yourdomain.com/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:title" content="Elite Dental Clinic - Modern Oral Healthcare">
+    <meta property="og:description" content="Luxury dental services with a focus on patient comfort and advanced technology.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Elite Dental Clinic">
+    <meta property="twitter:description" content="Bespoke dental care solutions. Created by MK Web Studio.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- LocalBusiness Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "DENTAL CLINIC",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[Address]",
+        "addressLocality": "City",
+        "addressRegion": "State",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      },
+      "telephone": "[Phone]",
+      "email": "[Email]",
+      "openingHours": "[Hours]",
+      "priceRange": "$$"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MK Web Studio Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+        <p>✨ Demo Website Created by <strong>MK Web Studio</strong> – This is a sample design for presentation purposes only.</p>
+        <button class="close-announcement" aria-label="Close Banner">&times;</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">DENTAL<span>CLINIC</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact" class="btn btn-primary">Book Now</a></li>
+                <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌓</button></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content container">
+            <h1 class="reveal">Elevating Your <br><span class="accent-text">Smile's Potential</span></h1>
+            <p class="reveal">Experience a new standard of dental luxury. We combine advanced clinical excellence with a boutique patient experience.</p>
+            <div class="hero-btns reveal">
+                <a href="#contact" class="btn btn-primary">Schedule Consultation</a>
+                <a href="#services" class="btn btn-outline">Explore Services</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats section">
+        <div class="container stats-grid">
+            <div class="stat-item reveal">
+                <h2 class="counter" data-target="15000">0</h2>
+                <p>Happy Patients</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="counter" data-target="25">0</h2>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="counter" data-target="12">0</h2>
+                <p>Specialists</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="counter" data-target="99">0</h2>
+                <p>% Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container grid-2">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800" alt="Modern Dental Equipment" loading="lazy">
+                <div class="image-accent"></div>
+            </div>
+            <div class="about-text reveal">
+                <span class="subtitle">About Our Clinic</span>
+                <h2>Redefining the Dental Experience</h2>
+                <p>At DENTAL CLINIC, we believe that a visit to the dentist should be as comfortable as it is effective. Our clinic is equipped with the latest diagnostic and treatment technologies to ensure precision and patient ease.</p>
+                <ul class="check-list">
+                    <li>Painless treatment protocols</li>
+                    <li>Advanced 3D imaging & diagnostics</li>
+                    <li>Luxury private suites for patients</li>
+                    <li>Highly experienced specialist team</li>
+                </ul>
+                <a href="#contact" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section bg-light" id="services">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="subtitle">Our Expertise</span>
+                <h2>World-Class Dental Services</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🦷</div>
+                    <h3>General Dentistry</h3>
+                    <p>Comprehensive oral health exams, cleanings, and preventative care for the whole family.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">✨</div>
+                    <h3>Cosmetic Dentistry</h3>
+                    <p>Veneers, professional whitening, and smile makeovers designed just for you.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🔩</div>
+                    <h3>Dental Implants</h3>
+                    <p>Permanent, natural-looking solutions for missing teeth using titanium technology.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🗹</div>
+                    <h3>Invisalign®</h3>
+                    <p>Straighten your teeth discreetly with the world's most advanced clear aligner system.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="subtitle">The Journey</span>
+                <h2>How We Care For You</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step reveal">
+                    <div class="step-num">01</div>
+                    <h4>Consultation</h4>
+                    <p>A comprehensive digital analysis of your oral health and aesthetic goals.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-num">02</div>
+                    <h4>Personalized Plan</h4>
+                    <p>We design a bespoke treatment roadmap tailored to your specific needs.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-num">03</div>
+                    <h4>Modern Treatment</h4>
+                    <p>Sit back and relax while our specialists perform your procedures with precision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery/Portfolio -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="subtitle">Our Results</span>
+                <h2>Clinic Showcase</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=600" alt="Dental Office" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=600" alt="Dentist at work" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&q=80&w=600" alt="Patient Smile" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&q=80&w=600" alt="Tech" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section bg-dark" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="subtitle">Patient Stories</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonial-slider reveal">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-slide active">
+                    <p class="quote">"The level of care and sophistication at this clinic is unmatched. I actually look forward to my dental visits now."</p>
+                    <div class="client-info">
+                        <strong>Sarah Johnson</strong>
+                        <span>(Sample Testimonial)</span>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-slide">
+                    <p class="quote">"Professional, clean, and state-of-the-art. The Invisalign treatment I received has completely changed my confidence."</p>
+                    <div class="client-info">
+                        <strong>Michael Chen</strong>
+                        <span>(Sample Testimonial)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button id="prevTest" class="slider-btn">←</button>
+                <button id="nextTest" class="slider-btn">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion-container">
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">Do you offer emergency dental services? <span class="icon">+</span></div>
+                    <div class="accordion-content">
+                        <p>Yes, we prioritize dental emergencies and aim to see you on the same day whenever possible.</p>
+                    </div>
+                </div>
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">What payment methods do you accept? <span class="icon">+</span></div>
+                    <div class="accordion-content">
+                        <p>We accept all major credit cards, insurance, and offer flexible financing plans through CareCredit.</p>
+                    </div>
+                </div>
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">How often should I visit for a checkup? <span class="icon">+</span></div>
+                    <div class="accordion-content">
+                        <p>We generally recommend a professional cleaning and examination every six months.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container grid-2">
+            <div class="contact-info reveal">
+                <h2>Get In Touch</h2>
+                <p>Have questions? We're here to help. Reach out to book an appointment or learn more about our services.</p>
+                <div class="info-list">
+                    <p>📍 [Address]</p>
+                    <p>📞 [Phone]</p>
+                    <p>✉️ [Email]</p>
+                    <p>🕒 [Hours]</p>
+                </div>
+                <!-- Google Maps Placeholder -->
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215!2d-73.987!3d40.758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzI4LjgiTiA3M8KwNTknMTMuMiJX!5e0!3m2!1sen!2sus!4v1625000000000!5m2!1sen!2sus" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contact-form-wrapper reveal">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="service">
+                            <option value="">Select Service</option>
+                            <option value="checkup">General Checkup</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="implants">Dental Implants</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    <div id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">DENTAL<span>CLINIC</span></a>
+                <p>Providing premium oral healthcare with a focus on aesthetics and patient comfort.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">FB</a> <a href="#">IG</a> <a href="#">LI</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 MK Web Studio. All Rights Reserved.</p>
+                <p>Designed & Developed by <a href="#" style="color:var(--accent);">MK Web Studio</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/[WhatsAppNumber]" class="float-btn whatsapp" aria-label="WhatsApp">💬</a>
+        <a href="tel:[Phone]" class="float-btn call" aria-label="Call Now">📞</a>
+        <button id="backToTop" class="float-btn top" aria-label="Back to Top">↑</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
